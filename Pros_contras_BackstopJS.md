@@ -7,6 +7,10 @@ Los resultados de la herramienta se podrán consultar en este enlace: [Ver resul
 
 Para realizar la comparación, se tomaron las imágenes de cada escenario separadas por cada versión de GHOST y se sube un http server mediante el cual cada escenario toma las imágenes que están ordenadas por paso y las compara. Al inicio se configuro un umbral de coincidencia incorrecta  de 0.1 varias de las pantallas marcaban diferencias y no pasaban la prueba, esto se presentaba en gran parte por que al realizar las pruebas con Kraken se generan datos aleatorios en las pantallas y por ese motivo las capturas se diferenciaban en los textos que mostraban. Para desechar esos casos se aumento el umbral de coincidencia incorrecta a 8, de esta manera las diferencias por el texto ya no daban pruebas fallidas.
 
+![backstop](https://user-images.githubusercontent.com/78768306/118370881-6d056700-b56f-11eb-9a23-79dc79c410ad.png)
+![Imagen4](https://user-images.githubusercontent.com/78768306/118348913-f3d82680-b512-11eb-8d01-2248c46374e3.png)
+
+
 Las diferencias fueron reportadas en la sección de Issues de este mismo repositorio que podrá consultar [aqui](https://github.com/hvaron83/pruebas-automatizadasE2E/issues) 
 
 **PROS**
