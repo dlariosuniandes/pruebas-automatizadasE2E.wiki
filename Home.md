@@ -14,4 +14,6 @@
 
 ### [Pros y contras herramienta BackstopJS](Pros_contras_BackstopJS)
 
+### [Pros y contras herramienta ResembleJS](Pros_contras_ResembleJS)
+
 
