@@ -3,11 +3,11 @@
 <hr>
 <h1>POOL DE DATOS A PRIORI</h1>
 
-<strong>Código de las pruebas</strong>: <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress del 20 al 40)
+<strong>Código de las pruebas</strong>: <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress del 20 al 37)
 
 <strong>Tecnología usada</strong>: Página <code>Mockaroo</code>
 
-<strong>Escenarios cubiertos</strong>: 20
+<strong>Escenarios cubiertos</strong>: 17
 
 <strong>Descripción de la estrategia</strong>:
 
@@ -18,7 +18,7 @@ Se generaron sets de datos a priori a través de Mockaroo para validar valores l
 ![post_data](https://user-images.githubusercontent.com/78768306/119239672-3e0f6800-bb10-11eb-937c-8fdb1e33aecb.png)
 
 ## Data Page
-![page_data](https://user-images.githubusercontent.com/78768306/119239685-51bace80-bb10-11eb-84e1-e39982852fe3.png)
+![page_data](https://user-images.githubusercontent.com/78768306/119240128-782e3900-bb13-11eb-907a-9229207d6978.png)
 
 ## Data Tag
 ![tag_data](https://user-images.githubusercontent.com/78768306/119239702-61d2ae00-bb10-11eb-81b0-8acf22265f96.png)
