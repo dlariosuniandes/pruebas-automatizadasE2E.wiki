@@ -1,10 +1,10 @@
 # Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas.
 
 <hr>
-**POOL DE DATOS A PRIORI**
+<h1>POOL DE DATOS A PRIORI</h1>
 
 <hr>
-**POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO**
+<h1>POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO</h1>
 
 <hr>
-**ESCENARIO ALEATORIO**
+<h1>ESCENARIO ALEATORIO</h1>
