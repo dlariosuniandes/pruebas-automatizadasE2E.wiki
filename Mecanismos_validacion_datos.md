@@ -3,6 +3,27 @@
 <hr>
 <h1>POOL DE DATOS A PRIORI</h1>
 
+<strong>Código de las pruebas</strong>: <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress del 20 al 40)
+
+<strong>Tecnología usada</strong>: Página <code>Mockaroo</code>
+
+<strong>Escenarios cubiertos</strong>: 20
+
+<strong>Descripción de la estrategia</strong>:
+
+Se generaron sets de datos a priori a través de Mockaroo para validar valores limite en los campos para crear Post, Tag y Page. Estos datos se integraron a nuevos escenarios en Cypress donde según el tipo de dato cambia el oráculo de prueba: [Ver pruebas](https://github.com/hvaron83/pruebas-automatizadasE2E/tree/main/cypress_ghost_3.42.5) 
+
+
+## Data Post
+![post_data](https://user-images.githubusercontent.com/78768306/119239672-3e0f6800-bb10-11eb-937c-8fdb1e33aecb.png)
+
+## Data Page
+![page_data](https://user-images.githubusercontent.com/78768306/119239685-51bace80-bb10-11eb-84e1-e39982852fe3.png)
+
+## Data Tag
+![tag_data](https://user-images.githubusercontent.com/78768306/119239702-61d2ae00-bb10-11eb-81b0-8acf22265f96.png)
+
+
 <hr>
 <h1>POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO</h1>
 
@@ -11,13 +32,13 @@
 
 <strong>Grupo de escenarios de pruebas</strong>: 1
 
-<strong>Código de las pruebas</strong>: <code>kraken_with_data_pool</code> (escenarios desarrollados en Kraken)
+<strong>Código de las pruebas</strong>: <code>kraken_with_data_pool</code> (escenarios desarrollados en Kraken) y <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress del 1 al 19)
 
 <strong>Tecnología usada</strong>: librería <code>Faker</code> para Ruby
 
-<strong>Escenarios cubiertos</strong>: 54
+<strong>Escenarios cubiertos</strong>: 54 (Kraken) y 19 (Cypress)
 
-<strong>Descripción de la estrategia</strong>:
+<strong>Descripción de la estrategia Kraken</strong>:
 
 En la ruta del código de las pruebas <code>kraken_with_data_pool/features/web/step_definitions/web_steps.rb</code> se hace uso de la función <code>random_text</code> que integra el uso de la librería <code>Faker</code> para ser consumidos en la definición de los pasos de los escenarios.
 
@@ -49,3 +70,8 @@ Se presenta a continuación la descripción de los valores de cada campo del arc
 Así, dentro del paso <i>When I load and execute test scenarios from file "user_profile_form_cases.csv"</i> se lee cada registro del archivo .csv y con los parámetros del archivo se genera el valor mediante el uso de la función <code>random_text</code> que como se indicó antes hace uso de la librería <code>Faker</code>.  Este paso además va generando archivos los archivos ocultos <code>kraken_with_data_pool/.user_profile_form_cases.csv.n_errors</code> y <code>kraken_with_data_pool/.user_profile_form_cases.csv.error_logs</code>.  El primero contiene un conteo de los escenarios de prueba que no cumplen con el indicador general del oráculo (campo <code>expected</code> del .csv) y el segundo los registros específicos que no hay cumplido con la bitácora.  El contenido de estos archivos es el usado pasa el paso <i>Then I should not see any failed scenario for file "user_profile_form_cases.csv"</i> de la definición del escenraio de pruebas.
 
 <strong>Incidencias reportadas</strong>: 9.  Ver en la pestaña <i>Issue</i> del repositorio los incidentes reportados que contienen el prefijo <i>[Validación de datos]</i>.
+
+<strong>Descripción de la estrategia Cypress</strong>:
+
+Los datos para los escenarios del 1 al 19 se generaron con la librería de Faker y fueron parte de la entrega inicial de la semana 5.
+
