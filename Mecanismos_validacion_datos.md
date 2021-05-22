@@ -11,7 +11,7 @@
 
 <strong>Grupo de escenarios de pruebas</strong>: 1
 
-<strong>Código de las pruebas</strong>: <code>kraken_with_data_pool</code> (escenarios desarrollador en Kraken)
+<strong>Código de las pruebas</strong>: <code>kraken_with_data_pool</code> (escenarios desarrollados en Kraken)
 
 <strong>Tecnología usada</strong>: librería <code>Faker</code> para Ruby
 
