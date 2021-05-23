@@ -26,6 +26,16 @@ Se generaron sets de datos a priori a través de Mockaroo para validar valores l
 
 <hr>
 <h1>POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO</h1>
+<strong>Código de las pruebas</strong>: <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress del XX al YY)
+
+<strong>Tecnología usada</strong>: API generado mediante página <code>Mockaroo</code>
+
+<strong>Escenarios cubiertos</strong>: XX
+
+<strong>Descripción de la estrategia</strong>:
+
+Se generaron sets de datos aleatorios mediante APIS a través de Mockaroo para validar valores limite en los campos para crear Post, Tag y Page. Estos datos se integraron a nuevos escenarios en Cypress donde según el tipo de dato cambia el oráculo de prueba: [Ver pruebas](https://github.com/hvaron83/pruebas-automatizadasE2E/tree/main/cypress_ghost_3.42.5) 
+
 
 <hr>
 <h1>ESCENARIO ALEATORIO</h1>
