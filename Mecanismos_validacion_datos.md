@@ -7,7 +7,7 @@
 
 <strong>Tecnología usada</strong>: Página <code>Mockaroo</code>
 
-<strong>Escenarios cubiertos</strong>: 17
+<strong>Escenarios cubiertos</strong>: 42
 
 <strong>Descripción de la estrategia</strong>:
 
