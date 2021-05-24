@@ -25,17 +25,22 @@ Se generaron sets de datos a priori a través de Mockaroo para validar valores l
 
 
 <hr>
-<h1>POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO</h1>
-<strong>Código de las pruebas</strong>: <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress del XX al YY)
+<h1>POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO ONLINE</h1>
+<strong>Código de las pruebas</strong>: <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress 38, 39, 40, 49, 50, 64,65)
 
 <strong>Tecnología usada</strong>: API generado mediante página <code>Mockaroo</code>
 
-<strong>Escenarios cubiertos</strong>: XX
+<strong>Escenarios cubiertos</strong>: 7
 
 <strong>Descripción de la estrategia</strong>:
 
-Se generaron sets de datos aleatorios mediante APIS a través de Mockaroo para validar valores limite en los campos para crear Post, Tag y Page. Estos datos se integraron a nuevos escenarios en Cypress donde según el tipo de dato cambia el oráculo de prueba: [Ver pruebas](https://github.com/hvaron83/pruebas-automatizadasE2E/tree/main/cypress_ghost_3.42.5) 
+Se generaron sets de datos aleatorios mediante APIS a través de Mockaroo para validar las fronteras limite en los campos para cambiar el nombre del sitio, invitar, revocar staff y longitud de email para login. Estos datos se integraron a nuevos escenarios en Cypress donde según el tipo de dato cambia el oráculo de prueba: [Ver pruebas](https://github.com/hvaron83/pruebas-automatizadasE2E/tree/main/cypress_ghost_3.42.5)
 
+## Data Schema
+![Mockaroo Schema](https://github.com/hvaron83/vinilos/blob/master/mockaroo-schema.png)
+
+## Data API
+![Mockaroo API](https://github.com/hvaron83/vinilos/blob/master/mockaroo-api.png)
 
 <hr>
 <h1>ESCENARIO ALEATORIO</h1>
