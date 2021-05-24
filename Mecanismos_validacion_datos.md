@@ -26,11 +26,11 @@ Se generaron sets de datos a priori a través de Mockaroo para validar valores l
 
 <hr>
 <h1>POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO ONLINE</h1>
-<strong>Código de las pruebas</strong>: <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress 38, 39, 40, 49, 50, 64,65)
+<strong>Código de las pruebas</strong>: <code>/cypress_ghost_3.42.5/cypress/integration</code> (escenarios desarrollados en Cypress 38, 39, 40, 49, 50, 64, 65, 66, 67, 68, 69, 70)
 
 <strong>Tecnología usada</strong>: API generado mediante página <code>Mockaroo</code>
 
-<strong>Escenarios cubiertos</strong>: 7
+<strong>Escenarios cubiertos</strong>: 12
 
 <strong>Descripción de la estrategia</strong>:
 
